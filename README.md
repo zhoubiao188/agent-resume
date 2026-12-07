@@ -317,7 +317,9 @@ scripts/
 
 ## 配套文章
 
-CSDN 连载文章发布后在这里补链接（仓库内草稿：[docs/csdn-article.md](docs/csdn-article.md)）。
+InfoQ 写作社区：[《Agent 崩在退款之后、记账之前：一次不重复退款的运行时实现》](https://xie.infoq.cn/article/c1ef764ba6e58546393c3abc1)
+
+仓库内草稿：[docs/csdn-article.md](docs/csdn-article.md)（与发布稿一致）。
 
 ## License
 
