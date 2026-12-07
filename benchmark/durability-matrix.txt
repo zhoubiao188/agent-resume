@@ -1,0 +1,4 @@
+mode|refunds_after_crash|refunds_after_resume|replayed|final_state
+NAIVE|1|2|False|COMPLETED
+JOURNAL_ONLY|1|2|False|COMPLETED
+DURABLE|1|1|True|COMPLETED

@@ -1,0 +1,34 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: agent-resume-gateway
+  cloud:
+    gateway:
+      server:
+        webflux:
+          httpclient:
+            connect-timeout: 3000
+            response-timeout: 3600s
+          routes:
+            - id: agent-service
+              uri: ${AGENT_URI:http://localhost:8081}
+              predicates:
+                - Path=/api/**
+            - id: downstream-service
+              uri: ${DOWNSTREAM_URI:http://localhost:8082}
+              predicates:
+                - Path=/downstream/**
+              filters:
+                - StripPrefix=1
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,gateway
+
+logging:
+  level:
+    io.agentresume: INFO

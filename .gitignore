@@ -1,0 +1,11 @@
+target/
+node_modules/
+dist/
+data/
+logs/
+*.log
+*.pid
+.DS_Store
+.idea/
+*.iml
+.env

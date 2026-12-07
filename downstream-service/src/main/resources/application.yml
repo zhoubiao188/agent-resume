@@ -1,0 +1,19 @@
+server:
+  port: 8082
+
+spring:
+  application:
+    name: downstream-service
+
+downstream:
+  data-dir: ${DOWNSTREAM_DATA_DIR:./data/downstream}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+logging:
+  level:
+    io.agentresume: INFO

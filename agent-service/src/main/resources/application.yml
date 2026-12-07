@@ -1,0 +1,27 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: agent-service
+
+agent:
+  data-dir: ${AGENT_DATA_DIR:./data/agent}
+  downstream-url: ${DOWNSTREAM_URL:http://localhost:8082}
+  owner: ${AGENT_OWNER:agent-service}
+  sse-heartbeat-ms: ${SSE_HEARTBEAT_MS:10000}
+  default-durability: ${DURABILITY_MODE:DURABLE}
+  demo:
+    crash-step: ${DEMO_CRASH_STEP:}
+    crash-mode: ${DEMO_CRASH_MODE:AFTER_TOOL}
+    hard-crash: ${DEMO_HARD_CRASH:false}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+
+logging:
+  level:
+    io.agentresume: INFO
