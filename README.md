@@ -317,9 +317,10 @@ scripts/
 
 ## 配套文章
 
-InfoQ 写作社区：[《Agent 崩在退款之后、记账之前：一次不重复退款的运行时实现》](https://xie.infoq.cn/article/c1ef764ba6e58546393c3abc1)
+- CSDN：[kill -9 之后，同一笔退款发了两次：Spring Boot 3 + Spring Cloud Gateway + React 做一套崩溃可恢复的 Agent 运行时（附完整源码）](https://blog.csdn.net/qwe86314/article/details/171972449)
+- InfoQ 写作社区：[《Agent 崩在退款之后、记账之前：一次不重复退款的运行时实现》](https://xie.infoq.cn/article/c1ef764ba6e58546393c3abc1)
 
-仓库内草稿：[docs/csdn-article.md](docs/csdn-article.md)（与发布稿一致）。
+仓库内草稿：[docs/csdn-article.md](docs/csdn-article.md)。
 
 ## License
 
